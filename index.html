@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Строй‑Эксперт — инженерный надзор и строительная экспертиза</title>
+  <meta name="description" content="Демо-концепт современного сайта для строительной экспертизы: обследование, технадзор, сметы, приемка и сопровождение объектов." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="#top"><span>SE</span> Строй‑Эксперт</a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Заявка</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Получить аудит</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">строительная экспертиза / технадзор / аудит смет</p>
+        <h1>Проверяем стройку так, чтобы подрядчик не проверял ваше терпение.</h1>
+        <p class="lead">Современный инженерный контроль: обследование зданий, приемка работ, сметная проверка и понятный отчёт с фотофиксацией, рисками и планом действий.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact">Разобрать объект</a>
+          <a class="btn ghost" href="#cases">Смотреть примеры</a>
+        </div>
+        <div class="trust">
+          <div><strong>24ч</strong><span>первичный разбор</span></div>
+          <div><strong>+18%</strong><span>средняя экономия сметы</span></div>
+          <div><strong>0 воды</strong><span>только факты и фото</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Инженерная карточка объекта">
+        <div class="scan-grid"></div>
+        <div class="helmet">⛑️</div>
+        <h2>Экспресс‑диагностика объекта</h2>
+        <ul>
+          <li><b>Фундамент:</b> риск просадки — средний</li>
+          <li><b>Смета:</b> найдено 7 спорных позиций</li>
+          <li><b>Работы:</b> 3 узла требуют вскрытия</li>
+        </ul>
+        <div class="meter"><span></span></div>
+        <p>Готовим отчёт: фото, замечания, приоритеты, переговорная позиция.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-title">
+        <p>что делаем</p>
+        <h2>Инженерные услуги без канцелярита</h2>
+      </div>
+      <div class="cards">
+        <article><span>01</span><h3>Обследование зданий</h3><p>Конструкции, трещины, износ, скрытые дефекты, рекомендации по усилению.</p></article>
+        <article><span>02</span><h3>Технический надзор</h3><p>Контроль качества работ, материалов, актов и соответствия проекту.</p></article>
+        <article><span>03</span><h3>Сметный аудит</h3><p>Находим завышения, дубли, лишние объёмы и слабые места договора.</p></article>
+        <article><span>04</span><h3>Приёмка объекта</h3><p>Проверка квартиры, дома, офиса или коммерческого помещения перед оплатой.</p></article>
+      </div>
+    </section>
+
+    <section id="cases" class="section cases">
+      <div class="section-title">
+        <p>примеры</p>
+        <h2>Как это выглядит для клиента</h2>
+      </div>
+      <div class="case-grid">
+        <div class="case big"><b>Коттедж 420 м²</b><span>нашли ошибку армирования и сэкономили переделку фундамента</span></div>
+        <div class="case"><b>Офис 900 м²</b><span>сняли 14% лишних работ из сметы</span></div>
+        <div class="case"><b>Квартира</b><span>приёмка с дефектной ведомостью за 1 день</span></div>
+      </div>
+    </section>
+
+    <section id="process" class="section process">
+      <div class="section-title">
+        <p>процесс</p>
+        <h2>От хаоса на объекте — к понятному решению</h2>
+      </div>
+      <ol>
+        <li><b>Бриф</b><span>получаем вводные, фото, документы, боль клиента</span></li>
+        <li><b>Выезд / аудит</b><span>фиксируем факты, замеры, риски и спорные места</span></li>
+        <li><b>Отчёт</b><span>готовим доказательную базу и план переговоров</span></li>
+        <li><b>Сопровождение</b><span>помогаем принять работы или обосновать претензии</span></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <div>
+        <p class="eyebrow">демо‑концепт сайта</p>
+        <h2>Покажите объект — скажем, где теряются деньги и качество.</h2>
+        <p>Эта страница — оригинальный демонстрационный вариант, не копия чужого сайта. Её можно быстро адаптировать под реальную компанию, услуги, кейсы и контакты.</p>
+      </div>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Заявка сохранена в демо';">
+        <input placeholder="Ваше имя" />
+        <input placeholder="Телефон или Telegram" />
+        <textarea placeholder="Что нужно проверить?"></textarea>
+        <button class="btn primary">Отправить на аудит</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© Демо-концепт «Строй‑Эксперт». Сделано за один запрос как быстрый прототип.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
